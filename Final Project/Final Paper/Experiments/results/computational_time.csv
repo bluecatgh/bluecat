@@ -1,0 +1,4 @@
+Model,Training_and_Tuning_Time_s
+Linear Regression,0.0029485760005627526
+Random Forest,4.778760966999471
+XGBoost,1.1463002519994916

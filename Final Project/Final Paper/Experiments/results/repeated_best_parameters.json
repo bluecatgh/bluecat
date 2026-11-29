@@ -1,0 +1,182 @@
+[
+  {
+    "Seed": 10,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 10,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 20,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 20,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 30,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 30,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 40,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 40,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 50,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 50,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 60,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 100
+    }
+  },
+  {
+    "Seed": 60,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 70,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 70,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 80,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": 12,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 80,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 90,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 90,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  {
+    "Seed": 100,
+    "Model": "Random Forest",
+    "Parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  {
+    "Seed": 100,
+    "Model": "XGBoost",
+    "Parameters": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  }
+]

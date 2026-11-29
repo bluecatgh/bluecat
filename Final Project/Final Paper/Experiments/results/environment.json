@@ -1,0 +1,35 @@
+{
+  "Python": "3.14.4",
+  "Operating system": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "Architecture": "x86_64",
+  "Dataset source": "Original UCI spreadsheet: Concrete_Data.xls",
+  "Total observations": 1030,
+  "Input features": 8,
+  "Test fraction": 0.2,
+  "Base random seed": 42,
+  "Cross-validation folds": 5,
+  "Repeated experiment seeds": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "Repeated hyperparameter tuning": "Independent five-fold CV within each training split",
+  "Package versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1",
+    "xlrd": "2.0.2",
+    "ucimlrepo": "0.0.7",
+    "ipykernel": "7.4.0"
+  }
+}
