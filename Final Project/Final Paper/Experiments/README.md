@@ -26,9 +26,11 @@ Dataset DOI: https://doi.org/10.24432/C5PK67
 The results folder contains:
 - Model performance metrics
 - Hyperparameter tuning results
+- XGBoost hyperparameter sensitivity analysis
 - Repeated experiments and confidence intervals
 - Curing-age ablation
 - Duplicate-controlled sensitivity analysis
+- Computational time measurements
 - Figures
 
 ## Benchmark Paper
