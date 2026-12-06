@@ -9,9 +9,9 @@ UCI Concrete Compressive Strength Dataset.
 - 8 input features
 - 1 regression target (MPa)
 
-Dataset DOI: https://doi.org/10.24432/C5PK67
-Original creator: I-Cheng Yeh (1998).
-License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Dataset DOI: https://doi.org/10.24432/C5PK67
+- Original creator: I-Cheng Yeh (1998).
+- License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Machine Learning Models
 1. Linear Regression
